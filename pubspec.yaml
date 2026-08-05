@@ -1,0 +1,73 @@
+name: cafenest_app
+description: Cafe Nest App
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  intl: ^0.20.2
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.1
+  google_sign_in: ^6.2.2
+  cloud_firestore: ^6.0.0
+  firebase_storage: ^13.0.0
+
+  flutter_localizations:
+    sdk: flutter
+
+  shared_preferences: ^2.5.3
+
+  image_picker: ^1.2.2
+  cached_network_image: ^3.4.1
+
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+
+  http: ^1.5.0
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  flutter_native_splash: ^2.4.6
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+flutter_native_splash:
+  color: "#F9EFD4"
+  image: assets/images/icon.png
+
+  android: true
+  ios: true
+  fullscreen: true
+
+  android_12:
+    color: "#F9EFD4"
+    image: assets/images/icon.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  image_path: "assets/images/icon.png"
+
+  adaptive_icon_background: "#F9EFD4"
+  adaptive_icon_foreground: "assets/images/icon.png"

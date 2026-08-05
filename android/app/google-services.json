@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "462862353701",
+    "project_id": "cafe-nest-dd831",
+    "storage_bucket": "cafe-nest-dd831.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:462862353701:android:887effc508fa4644f006cc",
+        "android_client_info": {
+          "package_name": "com.cafenest.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "462862353701-89682mnnjumqgrtn0lcifdkqv0gm1ja5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cafenest.app",
+            "certificate_hash": "3272a3283a025802404b7ddc73a30e459de20851"
+          }
+        },
+        {
+          "client_id": "462862353701-c24fqmohc67umi0lp2shmolpgs9p7r01.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIZbNSsKAPO-fpSW_2kEPvDk5NWebeDxY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "462862353701-c24fqmohc67umi0lp2shmolpgs9p7r01.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "462862353701-7gd6r39okeva01tkhde5qlhnr01schfa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cafenestApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
