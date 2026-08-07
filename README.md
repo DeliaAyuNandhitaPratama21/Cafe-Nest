@@ -62,8 +62,8 @@ lib/
 **1. Clone Repository**
 
 ```bash
-git clone https://github.com/dwitegarnugrahaputra/serkom-delia.git
-cd serkom-delia/serkom-mobile
+git clone https://github.com/DeliaAyuNandhitaPratama21/Cafe-Nest.git
+cd Cafe-Nest
 ```
 
 **2. Install Dependencies**
